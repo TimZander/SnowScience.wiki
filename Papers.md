@@ -1,0 +1,2 @@
+[Cordy 2009](https://github.com/TimZander/SnowScience/blob/master/CordyEtAl-2009-CompAssistAvyPred-CRST.pdf) Is not necessarily useful to my purposes, as I don't see a great way to improve upon it and it uses snow surface elevations directly observed which I would like to avoid. 
+[Dyer 2010](https://github.com/TimZander/SnowScience/blob/master/Dyer-ForecastingAvalanchesInThePacificNorthwest.pdf) 
