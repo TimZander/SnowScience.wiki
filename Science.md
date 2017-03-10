@@ -1,2 +1,3 @@
-[Inputs](Inputs)
-[Methods](Methods)
+[Inputs](Inputs)  
+[Methods](Methods)  
+[Papers](Papers)
