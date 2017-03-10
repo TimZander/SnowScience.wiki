@@ -1,0 +1,1 @@
+Plan to run EC2 instances computing, managed by SaltStack or other devops software. Not sure how presented to user at this moment
